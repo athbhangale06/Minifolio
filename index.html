@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #f5eff6   ;
+            padding: 40px;
+        }
+        #container{
+            background-color:rgb(247, 222, 247);
+            background: linear-gradient(135deg, rgb(247, 222, 247), #d4c1ec);
+            max-width: 600px;
+            margin:auto;
+            border-radius:14px;
+            padding:40px;
+        }
+        h1,#about, #skills,#content{
+            text-align: center;
+        }
+        #skill{
+            display: inline-block;
+            background-color: white;
+            padding: 8px 14px;
+            border-radius: 20px;
+            margin: bold;
+            color: #6d286d;
+        }
+        #actions{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px;
+        }
+        button{
+            padding: 12px 18px;
+            border:0;
+            border-radius: 8px;
+            background-color: #6d286d;
+            color:white;
+            font-weight: bold;
+        }
+        #content{
+            background-color: white;
+            padding: 16px;
+            border-radius: 8px;
+            display: none;
+        }
+        #highlight{
+            color: #6d286d;
+            font-weight: bold;
+
+        }
+        @media (max-width:600px){
+            #actions{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+   <div id="container">
+    <h1>Atharv Bhangale</h1>
+    <p id="about">Hello,currently I am learning <span id="highlight">MERN Stack</span> Development</p>
+    <br\>
+    <p id="about">previously I learntly<span id="highlight"> Full Stack Java Development</span> and<span id="highlight"> Python</span></p>
+    <div id="skills">
+        <p id="skill">Java</p>
+        <p id="skill">Python</p>
+        <p id="skill">SpringBoot</p>
+    </div>
+    <div id="actions">
+        <button onclick="showAbout()">About us</button>
+        <button onclick="showCert()">Certifcate</button>
+        <button onclick="showContacts()">Contact us</button>
+        <button onclick="showProjects()">Project</button>
+        
+    </div>
+    <div id="content"></div>
+   </div> 
+   <script>
+    let contentBox = document.getElementById("content");
+
+    function showAbout(){
+        contentBox.style.display = "block";
+        contentBox.innerText = "I am currently pursuing Computer Science Engineering.";
+    }
+     function showCert(){
+        contentBox.style.display = "block";
+        contentBox.innerText = "Full Stack Java ,Full Stack Python";
+    }
+     function showContacts(){
+        contentBox.style.display = "block";
+        contentBox.innerText = "Email:atharvabhangale2006@gmail.com";
+    }
+     function showProjects(){
+        contentBox.style.display = "block";
+        contentBox.innerText = "Virtual Banking System, Spotify, Youtube";
+    }
+     
+
+   </script>
+</body>
+</html>
